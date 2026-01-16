@@ -1,0 +1,1 @@
+Welcome to the SYS-360-Tech-Journal wiki! This course uses AWS.
